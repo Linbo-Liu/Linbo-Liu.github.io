@@ -18,6 +18,16 @@ const publications = [
     isSelected: false
   },
   {
+    title: "Prism-GRPO: Faster VLA Policy Optimization via Splitting Same-outcome Groups",
+    authors: "Zeyun Deng, Yuzhe Lu, Yawei Wang, <b>Linbo Liu</b>, Qing Ping, Han Ding, Guande Wu, Panpan Xu, Jun Huan",
+    venue: "AAAI, 2027",
+    links: [{ text: "Paper", url: "https://arxiv.org/abs/2608.17423" }],
+    isNew: true,
+    isPreprint: false,
+    isSelected: true,
+    selectedRank: 1
+  },
+  {
     title: "LLM Agents Already Know When to Call Tools - Even Without Reasoning",
     authors: "Chung-En Sun, <b>Linbo Liu</b>, Ge Yan, Zimo Wang, Tsui-Wei Weng",
     venue: "NeurIPS, 2026",
@@ -29,7 +39,7 @@ const publications = [
     isNew: true,
     isPreprint: false,
     isSelected: true,
-    selectedRank: 1
+    selectedRank: 2
   },
   {
     title: "CLEAR: Context Augmentation from Contrastive Learning of Experience via Agentic Reflection",
@@ -42,7 +52,7 @@ const publications = [
     isNew: true,
     isPreprint: false,
     isSelected: true,
-    selectedRank: 2
+    selectedRank: 3
   },
   {
     title: "The Cold-Start Safety Gap in LLM Agents",
@@ -57,16 +67,20 @@ const publications = [
     isNew: true,
     isPreprint: false,
     isSelected: true,
-    selectedRank: 3
+    selectedRank: 4
   },
   {
     title: "ReflCtrl: Controlling LLM Reflection Efficiently via Representation Engineering",
     authors: "Ge Yan, Chung-En Sun, <b>Linbo Liu</b>, Tsui-Wei Weng",
     venue: "COLM, 2026",
-    links: [{ text: "Paper", url: "https://arxiv.org/abs/2512.13979" }],
+    links: [
+      { text: "Paper", url: "https://arxiv.org/abs/2512.13979" },
+      { text: "Site", url: "https://lilywenglab.github.io/ReflCtrl/" },
+      { text: "Code", url: "https://github.com/Trustworthy-ML-Lab/ReflCtrl" }
+    ],
     isPreprint: false,
     isSelected: true,
-    selectedRank: 4
+    selectedRank: 5
   },
   {
     title: "MigrationBench: Repository-Level Code Migration Benchmark from Java 8",
@@ -80,7 +94,7 @@ const publications = [
     ],
     isPreprint: false,
     isSelected: true,
-    selectedRank: 5
+    selectedRank: 6
   },
   {
     title: "Enhancing Language Model Agents using Diversity of Thoughts",
@@ -91,7 +105,8 @@ const publications = [
       { text: "Code", url: "https://github.com/amazon-science/DiversityOfThoughts" }
     ],
     isPreprint: false,
-    isSelected: false
+    isSelected: true,
+    selectedRank: 7
   },
   {
     title: "Reasoning and Planning with Large Language Models in Code Development",
@@ -126,8 +141,7 @@ const publications = [
       { text: "Code", url: "https://github.com/awslabs/gluonts/tree/dev/src/gluonts/nursery/robust-mts-attack" }
     ],
     isPreprint: false,
-    isSelected: true,
-    selectedRank: 6
+    isSelected: false
   },
   {
     title: "A Bernstein-type Inequality for High Dimensional Linear Processes with Applications to Robust Estimation of Time Series Regressions",
@@ -141,6 +155,10 @@ const publications = [
 ];
 
 const newsItems = [
+  {
+    date: "Dec 2026",
+    text: 'Our paper <a href="https://arxiv.org/abs/2608.17423">Prism-GRPO: Faster VLA Policy Optimization via Splitting Same-outcome Groups</a> has been accepted at AAAI 2027.'
+  },
   {
     date: "Sep 2026",
     text: 'Our paper <a href="https://arxiv.org/abs/2605.09252">LLM Agents Already Know When to Call Tools - Even Without Reasoning</a> has been accepted at NeurIPS 2026.'
